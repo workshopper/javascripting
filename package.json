@@ -9,11 +9,11 @@
   "dependencies": {
     "colors": "1.4.0",
     "diff": "^9.0.0",
-    "workshopper-adventure": "^7.0.0"
+    "msee": "^0.3.5",
+    "simple-terminal-menu": "^2.0.0"
   },
   "devDependencies": {
-    "standard": "^17.1.2",
-    "workshopper-adventure-test": "^1.2.0"
+    "standard": "^17.1.2"
   },
   "engines": {
     "node": ">=22"
@@ -25,6 +25,6 @@
     "url": "https://github.com/workshopper/javascripting"
   },
   "scripts": {
-    "test": "standard && workshopper-adventure-test"
+    "test": "standard && node --test"
   }
 }

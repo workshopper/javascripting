@@ -19,5 +19,23 @@
         , "FUNCTIONS":              "FUNKSJONER"
         , "FUNCTION ARGUMENTS":     "FUNKSJONSARGUMENTER"
         , "SCOPE":                  "KONTEKST"
-    }
+    },
+  "cli": {
+    "chooseExercise": "Velg en oppgave med javascripting.",
+    "unknownExercise": "Ukjent oppgave: {value}. Se javascripting list.",
+    "unknownLanguage": "Ukjent språk: {code}. Se javascripting lang-list.",
+    "oneFile": "Oppgi én fil, for eksempel {example}. Bruk anførselstegn hvis navnet inneholder mellomrom.",
+    "missingFile": "Finner ikke filen «{file}» i {cwd}. Sjekk filstien.",
+    "suggestCommand": "Mente du «javascripting {command}»?",
+    "showHelp": "Vis kommandoene med javascripting help.",
+    "unknownCommand": "Ukjent kommando: {command}.",
+    "chooseLanguage": "VELG SPRÅK",
+    "exit": "AVSLUTT",
+    "finished": "Ingen flere oppgaver.",
+    "pass": "Bestått: {name}",
+    "fail": "Ikke bestått: {name}",
+    "exerciseArg": "NAVN",
+    "fileArg": "FIL",
+    "languageArg": "KODE"
+  }
 }

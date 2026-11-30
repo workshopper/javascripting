@@ -20,5 +20,23 @@
         , "FUNCTIONS":              "FONCTIONS"
         , "FUNCTION ARGUMENTS":     "ARGUMENTS DE FONCTIONS"
         , "SCOPE":                  "SCOPE"
-    }
+    },
+  "cli": {
+    "chooseExercise": "Choisissez un exercice avec javascripting.",
+    "unknownExercise": "Exercice inconnu : {value}. Consultez javascripting list.",
+    "unknownLanguage": "Langue inconnue : {code}. Consultez javascripting lang-list.",
+    "oneFile": "Indiquez un seul fichier, par exemple {example}. Entourez son nom de guillemets s’il contient des espaces.",
+    "missingFile": "Fichier « {file} » introuvable dans {cwd}. Vérifiez le chemin.",
+    "suggestCommand": "Vouliez-vous saisir « javascripting {command} » ?",
+    "showHelp": "Affichez les commandes avec javascripting help.",
+    "unknownCommand": "Commande inconnue : {command}.",
+    "chooseLanguage": "CHOISIR LA LANGUE",
+    "exit": "QUITTER",
+    "finished": "Il ne reste aucun exercice.",
+    "pass": "Réussi: {name}",
+    "fail": "Échec: {name}",
+    "exerciseArg": "NOM",
+    "fileArg": "FICHIER",
+    "languageArg": "CODE"
+  }
 }

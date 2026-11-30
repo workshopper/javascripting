@@ -20,5 +20,23 @@
 		, "FUNCTIONS":              "函式"
 		, "FUNCTION ARGUMENTS":     "函式的參數"
 		, "SCOPE":                  "作用域"
-	}
+	},
+  "cli": {
+    "chooseExercise": "請先執行 javascripting 選擇練習。",
+    "unknownExercise": "找不到練習「{value}」。請執行 javascripting list 查看清單。",
+    "unknownLanguage": "未知的語言代碼「{code}」。請執行 javascripting lang-list 查看清單。",
+    "oneFile": "請指定一個檔案，例如 {example}。檔名包含空格時請加上引號。",
+    "missingFile": "在 {cwd} 中找不到檔案「{file}」。請檢查檔案路徑。",
+    "suggestCommand": "你想輸入的是 javascripting {command} 嗎？",
+    "showHelp": "執行 javascripting help 查看指令清單。",
+    "unknownCommand": "未知的指令「{command}」。",
+    "chooseLanguage": "選擇語言",
+    "exit": "離開",
+    "finished": "沒有其他練習了。",
+    "pass": "通過: {name}",
+    "fail": "未通過: {name}",
+    "exerciseArg": "練習名稱",
+    "fileArg": "檔名",
+    "languageArg": "語言代碼"
+  }
 }
