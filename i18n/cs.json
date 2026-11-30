@@ -1,0 +1,42 @@
+{
+  "exercise": {
+    "INTRODUCTION": "Úvod",
+    "VARIABLES": "Proměnné",
+    "STRINGS": "Řetězce",
+    "STRING LENGTH": "Délka řetězce",
+    "REVISING STRINGS": "Úpravy řetězců",
+    "NUMBERS": "Čísla",
+    "ROUNDING NUMBERS": "Zaokrouhlování čísel",
+    "NUMBER TO STRING": "Převod čísla na řetězec",
+    "IF STATEMENT": "Podmínka if",
+    "FOR LOOP": "Cyklus for",
+    "ARRAYS": "Pole",
+    "ARRAY FILTERING": "Filtrování pole",
+    "ACCESSING ARRAY VALUES": "Přístup k prvkům pole",
+    "LOOPING THROUGH ARRAYS": "Procházení pole",
+    "OBJECTS": "Objekty",
+    "OBJECT PROPERTIES": "Vlastnosti objektu",
+    "OBJECT KEYS": "Klíče objektu",
+    "FUNCTIONS": "Funkce",
+    "FUNCTION ARGUMENTS": "Argumenty funkce",
+    "SCOPE": "Rozsah platnosti proměnných"
+  },
+  "cli": {
+    "chooseExercise": "Nejprve vyberte úlohu. Nabídku otevřete příkazem javascripting.",
+    "unknownExercise": "Neznámá úloha „{value}“. Názvy úloh zobrazíte příkazem javascripting list.",
+    "unknownLanguage": "Neznámý jazyk „{code}“. Kódy jazyků zobrazíte příkazem javascripting lang-list.",
+    "oneFile": "Zadejte název jednoho souboru, například {example}. Pokud název obsahuje mezery, uzavřete ho do uvozovek.",
+    "missingFile": "Soubor „{file}“ se v adresáři {cwd} nepodařilo najít. Zkontrolujte název nebo zadejte cestu k souboru.",
+    "suggestCommand": "Měli jste na mysli „javascripting {command}“?",
+    "showHelp": "Seznam příkazů zobrazíte pomocí javascripting help.",
+    "unknownCommand": "Neznámý příkaz „{command}“.",
+    "chooseLanguage": "VYBRAT JAZYK",
+    "exit": "UKONČIT",
+    "finished": "Žádné další úlohy.",
+    "pass": "Splněno: {name}",
+    "fail": "Zkuste to znovu: {name}",
+    "exerciseArg": "NÁZEV",
+    "fileArg": "SOUBOR",
+    "languageArg": "KÓD"
+  }
+}
