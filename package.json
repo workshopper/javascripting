@@ -9,7 +9,8 @@
   "dependencies": {
     "colors": "1.4.0",
     "diff": "^9.0.0",
-    "msee": "^0.3.5",
+    "marked": "^15.0.12",
+    "marked-terminal": "^7.3.1",
     "simple-terminal-menu": "^2.0.0"
   },
   "devDependencies": {
