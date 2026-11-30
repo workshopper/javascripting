@@ -16,6 +16,7 @@
 		, "LOOPING THROUGH ARRAYS": "배열을 루프하기"
 		, "OBJECTS":                "객체"
 		, "OBJECT PROPERTIES":      "객체 속성"
+		, "OBJECT KEYS":            "객체 키"
 		, "FUNCTIONS":              "함수"
 		, "FUNCTION ARGUMENTS":     "함수 인자"
 		, "SCOPE":                  "스코프"
