@@ -20,7 +20,7 @@ if (n > 1) {
 
 在文件中，声明一个名为 `fruit` 的变量。
 
-给 `fruit` 变量赋给**字符串**类型的值 **orange**。
+将字符串 **"orange"** 赋给变量 `fruit`。
 
 接下来要使用 `console.log()`。如果 `fruit` 值的长度大于五，打印出 "**The fruit name has more than five characters.**"；否则，打印出 "**The fruit name has five characters or less.**"
 

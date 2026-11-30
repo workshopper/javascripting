@@ -20,7 +20,7 @@ else 블록은 생략 가능하며 구문이 false일 경우 실행될 코드가
 
 이 파일 안에서, `fruit`라는 이름의 변수를 선언합니다.
 
-`fruit` 변수가 문자열 타입의 **orange**라는 값을 참조하도록 하세요.
+변수 `fruit`에 문자열 `"orange"`를 할당하세요.
 
 그리고 `console.log()`로 `fruit`의 값의 길이가 5보다 크면 **"The fruit name has more than five characters."**를 출력하고, 그렇지 않은 경우엔 "**The fruit name has five characters or less.**"를 출력하세요.
 

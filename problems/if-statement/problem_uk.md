@@ -20,7 +20,7 @@ if (n > 1) {
 
 У цьому файлі оголосити змінну `fruit`.
 
-Зробити змінну `fruit` рівною значенню **orange** з типом **String (Рядок)**.
+Присвойте змінній `fruit` рядок **"orange"**.
 
 Тоді використайте `console.log()`, щоб вивести "**The fruit name has more than five characters."**, якщо довжина значення `fruit` є більшою за 5.
 В іншому випадку, виведіть "**The fruit name has five characters or less.**"
