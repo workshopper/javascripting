@@ -1,11 +1,11 @@
 ---
 
-# CORRECT.
+# RIKTIG!
 
-Good job using the Object.keys() prototype method. Remember to use it when you need to list the keys of an object.
+Du har brukt `Object.keys(car)` til å hente nøklene til bilobjektet. Bruk denne metoden når du trenger en liste over nøklene til et objekt.
 
-The next challenge is all about **functions**.
+Den neste oppgaven handler om **funksjoner**.
 
-Run `javascripting` in the console to choose the next challenge.
+Kjør `javascripting` i terminalen for å velge neste oppgave.
 
 ---

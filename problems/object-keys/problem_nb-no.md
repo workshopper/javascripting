@@ -1,7 +1,6 @@
-JavaScript provides a native way of listing all the available keys of an object. This can be helpful for looping through all the properties of an object and manipulating their values accordingly.
+I JavaScript kan du bruke `Object.keys()` for å hente nøklene til et objekt. Du kan gå gjennom nøklene i en løkke og bruke hver nøkkel til å lese eller endre verdien til den tilhørende egenskapen.
 
-Here's an example of listing all object keys using the **Object.keys()**
-prototype method.
+Her henter vi nøklene fra et objekt som beskriver en bil.
 
 ```js
 const car = {
@@ -14,13 +13,11 @@ const keys = Object.keys(car)
 console.log(keys)
 ```
 
-The above code will print an array of strings, where each string is a key in the car object. `['make', 'model', 'year']`
+Koden skriver ut `['make', 'model', 'year']`. Hver streng i denne lista er en nøkkel i objektet `car`.
 
-## The challenge:
+## Oppgaven
 
-Create a file named `object-keys.js`.
-
-In that file, define a variable named `car` like this:
+Lag en fil som heter `object-keys.js`. Definer variabelen `car` slik i fila:
 
 ```js
 const car = {
@@ -30,14 +27,15 @@ const car = {
 }
 ```
 
-Then define another variable named `keys` like this:
+Definer deretter variabelen `keys` og la den inneholde nøklene til `car`:
+
 ```js
 const keys = Object.keys(car)
 ```
 
-Use `console.log()` to print the `keys` variable to the terminal.
+Bruk `console.log()` til å skrive ut `keys` i terminalen.
 
-Check to see if your program is correct by running this command:
+Kjør denne kommandoen for å sjekke at programmet ditt fungerer:
 
 ```bash
 javascripting verify object-keys.js
