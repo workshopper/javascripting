@@ -12,9 +12,7 @@ Also, take a look into our [troubleshooting documentation](https://github.com/wo
 
 ## Install Node.js
 
-Make sure Node.js is installed on your computer.
-
-Install it from [nodejs.org](https://nodejs.org/)
+Install a [Node.js LTS release](https://nodejs.org/en/download). The minimum supported version is Node.js 22. We use the oldest [LTS release line still supported by Node.js](https://github.com/nodejs/Release#release-schedule) as the minimum.
 
 ### Install `javascripting` with `npm`
 
