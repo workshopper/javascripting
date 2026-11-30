@@ -21,6 +21,12 @@ The workshopper automatically detects languages from the JSON files in `i18n`, s
 }
 ```
 
+## CLI messages
+
+Translate the `cli` section of `i18n/en.json` in the same language file as the exercise titles. This section covers the menu, help, grading results and input errors. Keep command names such as `javascripting verify` and placeholders such as `{command}` and `{file}` intact. You can move placeholders to suit the sentence. Missing messages fall back to English individually.
+
+To preview a translation, run `javascripting lang es`, then try `javascripting verfy`.
+
 ## Footer
 
 Workshoppers usually display a footer beneath the problem description, providing the user with help or additional information to make their way through. The footer is a [Markdown](https://en.wikipedia.org/wiki/Markdown) file located inside the `i18n/footer` directory, named after the language code, e.g. `ja.md`. 

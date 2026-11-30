@@ -19,5 +19,21 @@
 		, "FUNCTIONS":              "함수"
 		, "FUNCTION ARGUMENTS":     "함수 인자"
 		, "SCOPE":                  "스코프"
-	}
+	},
+  "cli": {
+    "chooseExercise": "javascripting으로 과제를 먼저 선택하세요.",
+    "unknownExercise": "알 수 없는 과제: {value}. javascripting list로 목록을 확인하세요.",
+    "unknownLanguage": "알 수 없는 언어: {code}. javascripting lang-list로 목록을 확인하세요.",
+    "oneFile": "파일 하나를 지정하세요. 예: {example}. 이름에 공백이 있으면 따옴표로 감싸세요.",
+    "missingFile": "{cwd}에서 파일 “{file}”을 찾을 수 없습니다. 경로를 확인하세요.",
+    "suggestCommand": "javascripting {command} 명령을 입력하려고 하셨나요?",
+    "showHelp": "javascripting help로 명령 목록을 확인하세요.",
+    "unknownCommand": "알 수 없는 명령: {command}.",
+    "chooseLanguage": "언어 선택",
+    "exit": "종료",
+    "finished": "남은 과제가 없습니다.",
+    "pass": "통과: {name}",
+    "fail": "실패: {name}",
+    "usage": "javascripting [menu | list | select 과제명 | print [과제명] | verify 파일 | run 파일 | next | current | completed | reset | lang [언어코드] | lang-list | version]"
+  }
 }

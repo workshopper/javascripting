@@ -20,5 +20,21 @@
         , "FUNCTIONS":              "FUNCTIES"
         , "FUNCTION ARGUMENTS":     "FUNCTIE ARGUMENTEN"
         , "SCOPE":                  "SCOPE"
-    }
+    },
+  "cli": {
+    "chooseExercise": "Kies een oefening met javascripting.",
+    "unknownExercise": "Onbekende oefening: {value}. Bekijk de lijst met javascripting list.",
+    "unknownLanguage": "Onbekende taal: {code}. Bekijk de lijst met javascripting lang-list.",
+    "oneFile": "Geef één bestand op, bijvoorbeeld {example}. Zet namen met spaties tussen aanhalingstekens.",
+    "missingFile": "Bestand ‘{file}’ niet gevonden in {cwd}. Controleer het pad.",
+    "suggestCommand": "Bedoelde je ‘javascripting {command}’?",
+    "showHelp": "Bekijk de opdrachten met javascripting help.",
+    "unknownCommand": "Onbekende opdracht: {command}.",
+    "chooseLanguage": "TAAL KIEZEN",
+    "exit": "AFSLUITEN",
+    "finished": "Er zijn geen oefeningen meer.",
+    "pass": "Geslaagd: {name}",
+    "fail": "Mislukt: {name}",
+    "usage": "javascripting [menu | list | select NAAM | print [NAAM] | verify BESTAND | run BESTAND | next | current | completed | reset | lang [CODE] | lang-list | version]"
+  }
 }

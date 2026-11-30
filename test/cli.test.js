@@ -20,6 +20,8 @@ test('learners select, verify and resume all exercises through the installed CLI
 
   assert.match(run(['verfiy'], 1), /Did you mean "javascripting verify"/)
   assert.match(run(['banana'], 1), /javascripting help/)
+  run(['lang', 'es'])
+  assert.match(run(['verfy'], 1), /¿Querías escribir «javascripting verify»/)
   run(['lang', 'ja'])
   assert.match(run(['verfy'], 1), /もしかして javascripting verify/)
   assert.match(run(['verify'], 1), /javascripting verify introduction.js/)

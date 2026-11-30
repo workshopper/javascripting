@@ -20,5 +20,21 @@
 		, "FUNCTIONS":              "函数"
 		, "FUNCTION ARGUMENTS":     "函数的参数"
 		, "SCOPE":                  "作用域"
-	}
+	},
+  "cli": {
+    "chooseExercise": "请先运行 javascripting 选择练习。",
+    "unknownExercise": "找不到练习“{value}”。请运行 javascripting list 查看列表。",
+    "unknownLanguage": "未知语言代码“{code}”。请运行 javascripting lang-list 查看列表。",
+    "oneFile": "请指定一个文件，例如 {example}。文件名包含空格时请加引号。",
+    "missingFile": "在 {cwd} 中找不到文件“{file}”。请检查文件路径。",
+    "suggestCommand": "你想输入的是 javascripting {command} 吗？",
+    "showHelp": "运行 javascripting help 查看命令列表。",
+    "unknownCommand": "未知命令“{command}”。",
+    "chooseLanguage": "选择语言",
+    "exit": "退出",
+    "finished": "没有更多练习了。",
+    "pass": "通过: {name}",
+    "fail": "未通过: {name}",
+    "usage": "javascripting [menu | list | select 练习名 | print [练习名] | verify 文件名 | run 文件名 | next | current | completed | reset | lang [语言代码] | lang-list | version]"
+  }
 }

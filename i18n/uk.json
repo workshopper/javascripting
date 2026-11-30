@@ -20,5 +20,21 @@
         , "FUNCTIONS":              "ФУНКЦІЇ"
         , "FUNCTION ARGUMENTS":     "АРГУМЕНТИ ФУНКЦІЙ"
         , "SCOPE":                  "ОБЛАСТЬ ВИДИМОСТІ"
-    }
+    },
+  "cli": {
+    "chooseExercise": "Виберіть вправу за допомогою javascripting.",
+    "unknownExercise": "Невідома вправа: {value}. Див. javascripting list.",
+    "unknownLanguage": "Невідома мова: {code}. Див. javascripting lang-list.",
+    "oneFile": "Укажіть один файл, наприклад {example}. Якщо назва містить пробіли, візьміть її в лапки.",
+    "missingFile": "Файл «{file}» не знайдено в {cwd}. Перевірте шлях.",
+    "suggestCommand": "Можливо, ви мали на увазі «javascripting {command}»?",
+    "showHelp": "Список команд: javascripting help.",
+    "unknownCommand": "Невідома команда: {command}.",
+    "chooseLanguage": "ВИБРАТИ МОВУ",
+    "exit": "ВИХІД",
+    "finished": "Вправ більше немає.",
+    "pass": "Правильно: {name}",
+    "fail": "Помилка: {name}",
+    "usage": "javascripting [menu | list | select НАЗВА | print [НАЗВА] | verify ФАЙЛ | run ФАЙЛ | next | current | completed | reset | lang [КОД] | lang-list | version]"
+  }
 }

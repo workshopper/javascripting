@@ -20,5 +20,21 @@
         , "FUNCTIONS":              "LE FUNZIONI"
         , "FUNCTION ARGUMENTS":     "ARGOMENTI DELLA FUNZIONE"
         , "SCOPE":                  "LO SCOPE"
-    }
+    },
+  "cli": {
+    "chooseExercise": "Scegli un esercizio con javascripting.",
+    "unknownExercise": "Esercizio sconosciuto: {value}. Consulta javascripting list.",
+    "unknownLanguage": "Lingua sconosciuta: {code}. Consulta javascripting lang-list.",
+    "oneFile": "Indica un solo file, ad esempio {example}. Usa le virgolette se il nome contiene spazi.",
+    "missingFile": "File «{file}» non trovato in {cwd}. Controlla il percorso.",
+    "suggestCommand": "Intendevi «javascripting {command}»?",
+    "showHelp": "Visualizza i comandi con javascripting help.",
+    "unknownCommand": "Comando sconosciuto: {command}.",
+    "chooseLanguage": "SCEGLI LINGUA",
+    "exit": "ESCI",
+    "finished": "Non ci sono altri esercizi.",
+    "pass": "Superato: {name}",
+    "fail": "Non superato: {name}",
+    "usage": "javascripting [menu | list | select NOME | print [NOME] | verify FILE | run FILE | next | current | completed | reset | lang [CODICE] | lang-list | version]"
+  }
 }

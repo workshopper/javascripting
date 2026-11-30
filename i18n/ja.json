@@ -19,5 +19,21 @@
 		, "FUNCTIONS":              "関数"
 		, "FUNCTION ARGUMENTS":     "関数の引数"
 		, "SCOPE":                  "スコープ"
-	}
+	},
+  "cli": {
+    "chooseExercise": "先に課題を選んでください。javascripting でメニューを開けます。",
+    "unknownExercise": "「{value}」という課題はありません。javascripting list で課題名を確認できます。",
+    "unknownLanguage": "言語コード「{code}」は使えません。javascripting lang-list で一覧を確認できます。",
+    "oneFile": "ファイル名を1つ指定してください。例: {example}（名前に空白がある場合は引用符で囲んでください）",
+    "missingFile": "「{file}」をファイルとして開けません。現在のフォルダーは {cwd} です。ファイル名と保存先を確認してください。",
+    "suggestCommand": "もしかして javascripting {command} ですか？",
+    "showHelp": "javascripting help でコマンド一覧を確認できます。",
+    "unknownCommand": "「{command}」というコマンドはありません。",
+    "chooseLanguage": "言語を選ぶ",
+    "exit": "終了",
+    "finished": "すべての課題が終了しました。",
+    "pass": "合格：{name}",
+    "fail": "不合格：{name}",
+    "usage": "javascripting [menu | list | select 課題名 | print [課題名] | verify ファイル名 | run ファイル名 | next | current | completed | reset | lang [言語コード] | lang-list | version]"
+  }
 }

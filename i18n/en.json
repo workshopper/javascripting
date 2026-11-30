@@ -1,0 +1,18 @@
+{
+  "cli": {
+    "chooseExercise": "Choose an exercise first. Run javascripting to open the menu.",
+    "unknownExercise": "Unknown exercise \"{value}\". Run javascripting list to see the exercise names.",
+    "unknownLanguage": "Unknown language \"{code}\". Run javascripting lang-list to see the language codes.",
+    "oneFile": "Give one file name. For example: {example}. Put names containing spaces in quotes.",
+    "missingFile": "Cannot find a file named \"{file}\" in {cwd}. Check the file name or give the path to your file.",
+    "suggestCommand": "Did you mean \"javascripting {command}\"?",
+    "showHelp": "Run javascripting help for a list of commands.",
+    "unknownCommand": "Unknown command \"{command}\".",
+    "chooseLanguage": "CHOOSE LANGUAGE",
+    "exit": "EXIT",
+    "finished": "No more exercises.",
+    "pass": "PASS: {name}",
+    "fail": "FAIL: {name}",
+    "usage": "javascripting [menu | list | select NAME | print [NAME] | verify FILE | run FILE | next | current | completed | reset | lang [CODE] | lang-list | version]"
+  }
+}
