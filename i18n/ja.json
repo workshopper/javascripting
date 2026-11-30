@@ -16,6 +16,7 @@
 		, "LOOPING THROUGH ARRAYS": "配列をループする"
 		, "OBJECTS":                "オブジェクト"
 		, "OBJECT PROPERTIES":      "オブジェクトのプロパティ"
+		, "OBJECT KEYS":            "オブジェクトのキー"
 		, "FUNCTIONS":              "関数"
 		, "FUNCTION ARGUMENTS":     "関数の引数"
 		, "SCOPE":                  "スコープ"
