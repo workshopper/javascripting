@@ -35,6 +35,8 @@
     "finished": "No quedan ejercicios.",
     "pass": "Correcto: {name}",
     "fail": "Incorrecto: {name}",
-    "usage": "javascripting [menu | list | select NOMBRE | print [NOMBRE] | verify ARCHIVO | run ARCHIVO | next | current | completed | reset | lang [CÓDIGO] | lang-list | version]"
+    "exerciseArg": "NOMBRE",
+    "fileArg": "ARCHIVO",
+    "languageArg": "CÓDIGO"
   }
 }

@@ -35,6 +35,8 @@
     "finished": "沒有其他練習了。",
     "pass": "通過: {name}",
     "fail": "未通過: {name}",
-    "usage": "javascripting [menu | list | select 練習名稱 | print [練習名稱] | verify 檔名 | run 檔名 | next | current | completed | reset | lang [語言代碼] | lang-list | version]"
+    "exerciseArg": "練習名稱",
+    "fileArg": "檔名",
+    "languageArg": "語言代碼"
   }
 }

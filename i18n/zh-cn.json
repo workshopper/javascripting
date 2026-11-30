@@ -35,6 +35,8 @@
     "finished": "没有更多练习了。",
     "pass": "通过: {name}",
     "fail": "未通过: {name}",
-    "usage": "javascripting [menu | list | select 练习名 | print [练习名] | verify 文件名 | run 文件名 | next | current | completed | reset | lang [语言代码] | lang-list | version]"
+    "exerciseArg": "练习名",
+    "fileArg": "文件名",
+    "languageArg": "语言代码"
   }
 }

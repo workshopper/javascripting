@@ -34,6 +34,8 @@
     "finished": "Ingen flere oppgaver.",
     "pass": "Bestått: {name}",
     "fail": "Ikke bestått: {name}",
-    "usage": "javascripting [menu | list | select NAVN | print [NAVN] | verify FIL | run FIL | next | current | completed | reset | lang [KODE] | lang-list | version]"
+    "exerciseArg": "NAVN",
+    "fileArg": "FIL",
+    "languageArg": "KODE"
   }
 }

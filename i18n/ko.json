@@ -34,6 +34,8 @@
     "finished": "남은 과제가 없습니다.",
     "pass": "통과: {name}",
     "fail": "실패: {name}",
-    "usage": "javascripting [menu | list | select 과제명 | print [과제명] | verify 파일 | run 파일 | next | current | completed | reset | lang [언어코드] | lang-list | version]"
+    "exerciseArg": "과제명",
+    "fileArg": "파일",
+    "languageArg": "언어코드"
   }
 }

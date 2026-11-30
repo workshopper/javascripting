@@ -35,6 +35,8 @@
     "finished": "Non ci sono altri esercizi.",
     "pass": "Superato: {name}",
     "fail": "Non superato: {name}",
-    "usage": "javascripting [menu | list | select NOME | print [NOME] | verify FILE | run FILE | next | current | completed | reset | lang [CODICE] | lang-list | version]"
+    "exerciseArg": "NOME",
+    "fileArg": "FILE",
+    "languageArg": "CODICE"
   }
 }

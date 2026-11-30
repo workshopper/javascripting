@@ -13,6 +13,8 @@
     "finished": "No more exercises.",
     "pass": "PASS: {name}",
     "fail": "FAIL: {name}",
-    "usage": "javascripting [menu | list | select NAME | print [NAME] | verify FILE | run FILE | next | current | completed | reset | lang [CODE] | lang-list | version]"
+    "exerciseArg": "NAME",
+    "fileArg": "FILE",
+    "languageArg": "CODE"
   }
 }

@@ -34,6 +34,8 @@
     "finished": "すべての課題が終了しました。",
     "pass": "合格：{name}",
     "fail": "不合格：{name}",
-    "usage": "javascripting [menu | list | select 課題名 | print [課題名] | verify ファイル名 | run ファイル名 | next | current | completed | reset | lang [言語コード] | lang-list | version]"
+    "exerciseArg": "課題名",
+    "fileArg": "ファイル名",
+    "languageArg": "言語コード"
   }
 }

@@ -35,6 +35,8 @@
     "finished": "Er zijn geen oefeningen meer.",
     "pass": "Geslaagd: {name}",
     "fail": "Mislukt: {name}",
-    "usage": "javascripting [menu | list | select NAAM | print [NAAM] | verify BESTAND | run BESTAND | next | current | completed | reset | lang [CODE] | lang-list | version]"
+    "exerciseArg": "NAAM",
+    "fileArg": "BESTAND",
+    "languageArg": "CODE"
   }
 }

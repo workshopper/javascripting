@@ -93,7 +93,16 @@ function execute ([command = 'menu', ...args]) {
       return console.log(code)
     }
     case 'version': case '--version': case 'v': return console.log(require('./package.json').version)
-    case 'help': case '--help': return console.log(message('usage'))
+    case 'help': case '--help': {
+      const exercise = message('exerciseArg')
+      const file = message('fileArg')
+      const languageCode = message('languageArg')
+      const commands = [
+        'menu', 'list', `select ${exercise}`, `print [${exercise}]`, `verify ${file}`, `run ${file}`,
+        'next', 'current', 'completed', 'reset', `lang [${languageCode}]`, 'lang-list', 'version', 'help'
+      ]
+      return commands.forEach(command => console.log('javascripting ' + command))
+    }
     case 'reset':
       state.save('current', null)
       state.save('completed', [])
