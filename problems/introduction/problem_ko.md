@@ -12,19 +12,27 @@ cd javascripting
 
 을 통해 `javascripting` 폴더 안으로 디렉터리를 변경하세요.
 
+`introduction.js` 파일을 만드세요.
+
+macOS 또는 Linux에서:
+
 ```bash
 touch introduction.js
 ```
 
-를 입력해 `introduction.js`이라는 파일을 만드세요.
+Windows PowerShell에서:
 
-윈도우라면
+```powershell
+New-Item introduction.js -ItemType File
+```
 
-```bash
+Windows 명령 프롬프트(`cmd.exe`)에서:
+
+```bat
 type NUL > introduction.js
 ```
 
-(`type`도 명령어의 일부입니다!)로 만들 수 있습니다.
+텍스트 편집기에서 직접 파일을 만들어도 됩니다. 파일을 UTF-8로 저장하세요.
 
 좋아하는 편집기에서 파일을 열고 다음 내용을 넣으세요.
 

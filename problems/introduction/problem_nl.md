@@ -12,19 +12,29 @@ Ga nu naar de `javascripting` folder:
 cd javascripting
 ```
 
-Maak een nieuw bestand met de naam `introduction.js`:
+Maak een bestand met de naam `introduction.js`.
+
+Op macOS of Linux:
 
 ```bash
 touch introduction.js
 ```
 
-Of, als je op Windows werkt: 
-```bash
+In Windows PowerShell:
+
+```powershell
+New-Item introduction.js -ItemType File
+```
+
+In de Windows-opdrachtprompt (`cmd.exe`):
+
+```bat
 type NUL > introduction.js
 ```
-(`type` is deel van het commando!)
 
-Open thet bestand in je favoriete editor en voeg deze tekst toe:
+Je kunt het bestand ook rechtstreeks in je teksteditor maken. Sla het op met de tekencodering UTF-8.
+
+Open het bestand in je favoriete editor en voeg deze tekst toe:
 
 ```js
 console.log('hello')

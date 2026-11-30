@@ -12,17 +12,27 @@ Allez dans le dossier `javascripting` avec cette commande :
 cd javascripting
 ```
 
-Créez un fichier nommé `introduction.js` :
+Créez un fichier nommé `introduction.js`.
+
+Sous macOS ou Linux :
 
 ```bash
 touch introduction.js
 ```
 
-ou si vous êtes sur Windows :
-```bash
+Dans Windows PowerShell :
+
+```powershell
+New-Item introduction.js -ItemType File
+```
+
+Dans l’invite de commandes Windows (`cmd.exe`) :
+
+```bat
 type NUL > introduction.js
 ```
-( `type` fait partie de la commande ! )
+
+Vous pouvez aussi créer le fichier dans votre éditeur de texte. Enregistrez-le en UTF-8.
 
 Ouvrez le fichier dans votre éditeur favori, et ajoutez ce texte :
 

@@ -12,17 +12,27 @@ Bytt til `javascripting` katalogen:
 cd javascripting
 ```
 
-Lag en fil som heter `introduction.js`:
+Lag en fil som heter `introduction.js`.
+
+På macOS eller Linux:
 
 ```bash
 touch introduction.js
 ```
- eller hvis du bruker Windows, 
 
-```bash
+I Windows PowerShell:
+
+```powershell
+New-Item introduction.js -ItemType File
+```
+
+I ledeteksten i Windows (`cmd.exe`):
+
+```bat
 type NUL > introduction.js
 ```
-(`type` er en del av kommandoen!)
+
+Du kan også opprette fila direkte i et tekstredigeringsprogram. Lagre den med UTF-8-koding.
 
 Åpne filen i din favoritt editor og legg til følgende tekst:
 
