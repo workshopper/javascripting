@@ -28,16 +28,17 @@ function execute ([command = 'menu', ...args]) {
   const language = [state.read('lang', {})?.selected, locale, locale.split('-')[0], 'en']
     .find(code => languages.includes(code))
   const titles = language === 'en' ? {} : require(path.join(translations, language + '.json')).exercise
+  const message = (english, japanese) => language === 'ja' ? japanese : english
   const title = name => titles[name] || name
   const current = state.read('current', null)
   const completed = state.read('completed', [])
   function find (value) {
-    if (!value) throw new Error('Select an exercise with javascripting select NAME.')
+    if (!value) throw new Error(message('Choose an exercise first. Run javascripting to open the menu.', '先に課題を選んでください。javascripting でメニューを開けます。'))
     const name = /^\d+$/.test(value)
       ? exercises[Number(value)]
       : exercises.find(name =>
         name === value.replace(/[_-]/g, ' ').toUpperCase() || title(name) === value)
-    if (!name) throw new Error('Unknown exercise: ' + value)
+    if (!name) throw new Error(message(`Unknown exercise "${value}". Run javascripting list to see the exercise names.`, `「${value}」という課題はありません。javascripting list で課題名を確認できます。`))
     return name
   }
   function directory (name) {
@@ -87,7 +88,7 @@ function execute ([command = 'menu', ...args]) {
         })), languages.indexOf(language))
       }
       const code = args[0].replace('_', '-').toLowerCase()
-      if (!languages.includes(code)) throw new Error('Unknown language: ' + code)
+      if (!languages.includes(code)) throw new Error(message(`Unknown language "${code}". Run javascripting lang-list to see the language codes.`, `言語コード「${code}」は使えません。javascripting lang-list で一覧を確認できます。`))
       state.save('lang', { selected: code })
       return console.log(code)
     }
@@ -98,8 +99,16 @@ function execute ([command = 'menu', ...args]) {
       state.save('completed', [])
       return
     case 'run': case 'verify': {
+      const example = 'javascripting ' + command + ' ' + (current || exercises[0]).toLowerCase().replace(/ /g, '-') + '.js'
+      if (args.length !== 1) {
+        throw new Error(message(`Give one file name. For example: ${example}. Put names containing spaces in quotes.`,
+          `ファイル名を1つ指定してください。例: ${example}（名前に空白がある場合は引用符で囲んでください）`))
+      }
       const name = find(current)
-      if (!args[0]) throw new Error('Usage: javascripting ' + command + ' FILE')
+      if (!fs.statSync(args[0], { throwIfNoEntry: false })?.isFile()) {
+        throw new Error(message(`Cannot find a file named "${args[0]}" in ${process.cwd()}. Check the file name or give the path to your file.`,
+          `「${args[0]}」をファイルとして開けません。現在のフォルダーは ${process.cwd()} です。ファイル名と保存先を確認してください。`))
+      }
       const output = file => execFileSync(process.execPath, [path.resolve(file)], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'inherit'] })
       const actual = output(args[0])
       if (command === 'run') return process.stdout.write(actual)
@@ -115,7 +124,16 @@ function execute ([command = 'menu', ...args]) {
       console.log('PASS: ' + title(name))
       return render(localized(directory(name), 'solution', language))
     }
-    default: throw new Error(usage)
+    default: {
+      const commands = ['menu', 'list', 'select', 'print', 'verify', 'run', 'next', 'current', 'completed', 'reset', 'lang', 'lang-list', 'version', 'help']
+      const distance = word => diffChars(command.toLowerCase(), word)
+        .reduce((sum, part) => sum + (part.added || part.removed ? part.count : 0), 0)
+      const closest = commands.map(word => ({ word, score: distance(word) })).sort((a, b) => a.score - b.score)
+      const hint = closest[0].score <= 2 && closest[0].score < closest[1].score
+        ? message(`Did you mean "javascripting ${closest[0].word}"?`, `もしかして javascripting ${closest[0].word} ですか？`)
+        : message('Run javascripting help for a list of commands.', 'javascripting help でコマンド一覧を確認できます。')
+      throw new Error(message(`Unknown command "${command}".`, `「${command}」というコマンドはありません。`) + '\n' + hint)
+    }
   }
 }
 
