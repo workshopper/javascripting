@@ -1,11 +1,11 @@
 ---
 
-# CORRECT.
+# 정답입니다!
 
-Good job using the Object.keys() prototype method. Remember to use it when you need to list the keys of an object.
+`Object.keys(car)`로 자동차 객체의 키를 배열에 담았습니다. 다른 객체의 키가 필요할 때도 같은 메서드를 사용할 수 있습니다.
 
-The next challenge is all about **functions**.
+다음 과제는 **함수**에 관한 것입니다.
 
-Run `javascripting` in the console to choose the next challenge.
+터미널에서 `javascripting`을 실행해 다음 과제를 선택하세요.
 
 ---
