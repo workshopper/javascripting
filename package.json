@@ -9,15 +9,15 @@
   "dependencies": {
     "colors": "1.4.0",
     "diff": "^9.0.0",
-    "marked": "^15.0.12",
-    "marked-terminal": "^7.3.1",
+    "marked": "^18.3.0",
+    "marked-terminal": "^8.0.1",
     "simple-terminal-menu": "^2.0.0"
   },
   "devDependencies": {
     "standard": "^17.1.2"
   },
   "engines": {
-    "node": ">=22"
+    "node": ">=22.12.0"
   },
   "license": "MIT",
   "main": "./index.js",

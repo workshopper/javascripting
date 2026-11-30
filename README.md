@@ -12,7 +12,7 @@ Also, take a look into our [troubleshooting documentation](https://github.com/wo
 
 ## Install Node.js
 
-Install a [Node.js LTS release](https://nodejs.org/en/download). The minimum supported version is Node.js 22. We use the oldest [LTS release line still supported by Node.js](https://github.com/nodejs/Release#release-schedule) as the minimum.
+Install a [Node.js LTS release](https://nodejs.org/en/download). The minimum supported version is Node.js 22.12.0. We use the oldest [LTS release line still supported by Node.js](https://github.com/nodejs/Release#release-schedule) as the minimum.
 
 ### Install `javascripting` with `npm`
 
