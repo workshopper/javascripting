@@ -16,6 +16,7 @@
         , "LOOPING THROUGH ARRAYS": "ITERERE GJENNOM ARRAYER"
         , "OBJECTS":                "OBJEKTER"
         , "OBJECT PROPERTIES":      "OBJEKTEGENSKAPER"
+        , "OBJECT KEYS":            "OBJEKTNØKLER"
         , "FUNCTIONS":              "FUNKSJONER"
         , "FUNCTION ARGUMENTS":     "FUNKSJONSARGUMENTER"
         , "SCOPE":                  "KONTEKST"
