@@ -2,7 +2,8 @@ const fs = require('node:fs')
 const path = require('node:path')
 const { execFileSync } = require('node:child_process')
 const menuFactory = require('simple-terminal-menu/factory')
-const msee = require('msee')
+const { Marked } = require('marked')
+const { markedTerminal } = require('marked-terminal')
 const { diffChars } = require('diff')
 const colors = require('colors/safe')
 const exercises = require('./menu.json')
@@ -18,8 +19,10 @@ function localized (directory, base, language) {
   return read(fs.existsSync(translated) ? translated : path.join(directory, base + '.md'))
 }
 
+const renderer = new Marked(markedTerminal({ emoji: false }))
+
 function render (markdown) {
-  console.log(msee.parse(markdown))
+  process.stdout.write(renderer.parse(markdown))
 }
 
 function execute ([command = 'menu', ...args]) {
