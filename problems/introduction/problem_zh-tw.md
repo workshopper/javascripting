@@ -12,9 +12,27 @@ mkdir javascripting
 cd javascripting
 ```
 
-建立一個名為 `introduction.js` 的檔案：
+建立一個名為 `introduction.js` 的檔案。
 
-非 Windows 用戶，請執行 `touch introduction.js`；Windows 用戶，請執行 `type NUL > introduction.js`（注意，`type` 也是這個命令的一部分！）
+在 macOS 或 Linux 中：
+
+```bash
+touch introduction.js
+```
+
+在 Windows PowerShell 中：
+
+```powershell
+New-Item introduction.js -ItemType File
+```
+
+在 Windows 命令提示字元（`cmd.exe`）中：
+
+```bat
+type NUL > introduction.js
+```
+
+你也可以直接在文字編輯器中建立檔案。請使用 UTF-8 編碼儲存。
 
 使用你最喜歡的編輯器，打開這個檔案，然後將下面這行程式碼加入到檔案中：
 

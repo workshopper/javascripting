@@ -12,17 +12,27 @@ mkdir javascripting
 cd javascripting
 ```
 
-Создайте файл `introduction.js`:
+Создайте файл `introduction.js`.
+
+В macOS или Linux:
 
 ```bash
 touch introduction.js
 ```
 
-или, если у вас Windows,
-```bash
+В Windows PowerShell:
+
+```powershell
+New-Item introduction.js -ItemType File
+```
+
+В командной строке Windows (`cmd.exe`):
+
+```bat
 type NUL > introduction.js
 ```
-(`type` это тоже часть команды!)
+
+Файл также можно создать в текстовом редакторе. Сохраните его в кодировке UTF-8.
 
 Откройте этот файл в вашем любимом редакторе и добавьте следующий текст:
 

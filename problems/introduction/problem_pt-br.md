@@ -12,16 +12,27 @@ Mude o diretório do console para a pasta que você acabou de criar:
 cd javascripting
 ```
 
-Crie um arquivo chamado `introduction.js`:
+Crie um arquivo chamado `introduction.js`.
+
+No macOS ou no Linux:
 
 ```bash
 touch introduction.js
 ```
- ou se você estiver no Windows execute o comando: 
 
-```bash
+No Windows PowerShell:
+
+```powershell
+New-Item introduction.js -ItemType File
+```
+
+No Prompt de Comando do Windows (`cmd.exe`):
+
+```bat
 type NUL > introduction.js
 ```
+
+Você também pode criar o arquivo diretamente no seu editor de texto. Salve-o com a codificação UTF-8.
 
 Abra o arquivo no seu editor favorito, e adicione este texto:
 
