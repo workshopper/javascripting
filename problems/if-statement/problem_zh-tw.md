@@ -20,7 +20,7 @@ if (n > 1) {
 
 在該檔案中，宣告一個名為 `fruit` 的變數。
 
-給 `fruit` 變數賦予 **字串** 型別的值 **orange**。
+將字串 **"orange"** 指派給變數 `fruit`。
 
 接下來要使用 `console.log()`。如果 `fruit` 值的長度大於五，印出 "**The fruit name has more than five characters.**"；否則就印出 "**The fruit name has five characters or less.**"
 
