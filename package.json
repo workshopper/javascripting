@@ -1,7 +1,7 @@
 {
   "name": "javascripting",
   "description": "Learn JavaScript by adventuring around in the terminal.",
-  "version": "2.7.4",
+  "version": "3.0.0",
   "author": "sethvincent",
   "bin": {
     "javascripting": "./bin/javascripting"
