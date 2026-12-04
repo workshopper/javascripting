@@ -1,12 +1,11 @@
 # JAVASCRIPTING
 
-> Learn JavaScript by adventuring around in the terminal.  
+Learn JavaScript by adventuring around in the terminal.  
 
-> _Looking for more interactive tutorials like this? Go to [nodeschool.io](http://nodeschool.io)._
+Looking for more interactive tutorials like this? Go to [nodeschool.io](http://nodeschool.io).
 
 ## Get help
-Having issues with javascripting? Get help troubleshooting in the [nodeschool discussions repo](https://github.com/nodeschool/discussions),
-on [gitter](https://gitter.im/nodeschool/discussions) or in [repository issues](https://github.com/workshopper/javascripting/issues)
+Having issues with javascripting? Get help troubleshooting in [repository issues](https://github.com/workshopper/javascripting/issues)
 
 Also, take a look into our [troubleshooting documentation](https://github.com/workshopper/javascripting/blob/master/TROUBLESHOOTING.md)
 
@@ -47,14 +46,6 @@ Choose a challenge by hitting enter.
 In the gif I'm using the command line editor `nano` ([here are some basic usage tips for nano](https://github.com/sethvincent/dev-envs-book/blob/master/chapters/05-editors.md#nano)).  
 
 You can use any editor you like. 
-
-[atom](http://atom.io) or [brackets](http://brackets.io/) are both good options.
-
-## Need help with an exercise?
-
-Open an issue in the [nodeschool/discussions repo](https://github.com/nodeschool/discussions)
-
-Include the name `javascripting` and the name of the challenge you're working on in the title of the issue.
 
 ## Get Involved
 
