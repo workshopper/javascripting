@@ -7,7 +7,7 @@ Looking for more interactive tutorials like this? Go to [nodeschool.io](http://n
 ## Get help
 Having issues with javascripting? Get help troubleshooting in [repository issues](https://github.com/workshopper/javascripting/issues)
 
-Also, take a look into our [troubleshooting documentation](https://github.com/workshopper/javascripting/blob/master/TROUBLESHOOTING.md)
+Also, take a look into our [troubleshooting documentation](TROUBLESHOOTING.md)
 
 ## Install Node.js
 
@@ -47,7 +47,7 @@ You can use any editor you like.
 
 ## Get Involved
 
-Code contributions welcome! Please check our [documentation on contributing](https://github.com/workshopper/javascripting/blob/master/CONTRIBUTING.md) to get started.
+Code contributions welcome! Please check our [documentation on contributing](CONTRIBUTING.md) to get started.
 
 ## License
 
