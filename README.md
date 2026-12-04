@@ -13,19 +13,9 @@ Also, take a look into our [troubleshooting documentation](https://github.com/wo
 
 Install a [Node.js LTS release](https://nodejs.org/en/download). The minimum supported version is Node.js 22.12.0. We use the oldest [LTS release line still supported by Node.js](https://github.com/nodejs/Release#release-schedule) as the minimum.
 
-### Install `javascripting` with `npm`
-
-Open your terminal and run this command:
-
-```
-npm install -g javascripting
-```
-
-The `-g` option installs this module globally so that you can run it as a command in your terminal.
-
 ### Install from GitHub Releases
 
-For versions distributed through [GitHub Releases](https://github.com/workshopper/javascripting/releases), use the version-specific command in the release notes. For version 3.0.0, run
+Use the version-specific install command in the [GitHub release notes](https://github.com/workshopper/javascripting/releases). For version 3.0.0, run
 
 ```sh
 npm install -g https://github.com/workshopper/javascripting/releases/download/v3.0.0/javascripting-3.0.0.tgz
