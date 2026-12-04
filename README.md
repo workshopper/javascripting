@@ -23,6 +23,14 @@ npm install -g javascripting
 
 The `-g` option installs this module globally so that you can run it as a command in your terminal.
 
+### Install from GitHub Releases
+
+For versions distributed through [GitHub Releases](https://github.com/workshopper/javascripting/releases), use the version-specific command in the release notes. For version 3.0.0, run
+
+```sh
+npm install -g https://github.com/workshopper/javascripting/releases/download/v3.0.0/javascripting-3.0.0.tgz
+```
+
 ## Run the workshop
 
 Open your terminal and run the following command:

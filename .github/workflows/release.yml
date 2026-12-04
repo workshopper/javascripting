@@ -1,0 +1,79 @@
+name: GitHub Release
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-${{ github.ref }}
+
+jobs:
+  package:
+    runs-on: ubuntu-slim
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22.x
+          cache: npm
+      - name: Check tag and package version
+        run: |
+          version=$(node -p 'require("./package.json").version')
+          if [[ "$GITHUB_REF_NAME" != "v$version" ]]; then
+            echo "Tag $GITHUB_REF_NAME must match package version v$version" >&2
+            exit 1
+          fi
+      - run: npm ci
+      - run: npm test
+      - run: npm pack
+      - name: Test the packaged CLI
+        run: |
+          prefix=$(mktemp -d)
+          npm install --global --prefix "$prefix" "./javascripting-${GITHUB_REF_NAME#v}.tgz"
+          cd "$prefix"
+          HOME="$prefix" LANG=en ./bin/javascripting --help
+          HOME="$prefix" LANG=en ./bin/javascripting select 0
+          HOME="$prefix" LANG=en ./bin/javascripting current | grep -F INTRODUCTION
+      - uses: actions/upload-artifact@v4
+        with:
+          name: npm-package
+          path: javascripting-*.tgz
+          if-no-files-found: error
+
+  publish:
+    needs: package
+    runs-on: ubuntu-slim
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22.x
+      - uses: actions/download-artifact@v4
+        with:
+          name: npm-package
+      - name: Publish and verify the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          package="javascripting-${GITHUB_REF_NAME#v}.tgz"
+          url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/releases/download/$GITHUB_REF_NAME/$package"
+          cat > "$RUNNER_TEMP/release-notes.md" <<NOTES
+          Requires Node.js 22.12.0 or later.
+
+          \`\`\`sh
+          npm install -g $url
+          javascripting
+          \`\`\`
+          NOTES
+          if ! gh release view "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" >/dev/null; then
+            gh release create "$GITHUB_REF_NAME" "$package" --repo "$GITHUB_REPOSITORY" \
+              --verify-tag --generate-notes --notes-file "$RUNNER_TEMP/release-notes.md"
+          fi
+          prefix=$(mktemp -d)
+          npm install --global --prefix "$prefix" "$url"
+          cd "$prefix"
+          HOME="$prefix" LANG=en ./bin/javascripting --help
