@@ -6,8 +6,32 @@ name: Node.js CI
 on:
   push:
     branches: [ main ]
+    paths:
+      - 'index.js'
+      - 'bin/**'
+      - 'lib/**'
+      - 'test/**'
+      - 'package.json'
+      - 'package-lock.json'
+      - 'menu.json'
+      - 'solutions/**'
+      - 'problems/**'
+      - 'i18n/**'
+      - '.github/workflows/node.js.yml'
   pull_request:
     branches: [ main ]
+    paths:
+      - 'index.js'
+      - 'bin/**'
+      - 'lib/**'
+      - 'test/**'
+      - 'package.json'
+      - 'package-lock.json'
+      - 'menu.json'
+      - 'solutions/**'
+      - 'problems/**'
+      - 'i18n/**'
+      - '.github/workflows/node.js.yml'
 
 jobs:
   build:
