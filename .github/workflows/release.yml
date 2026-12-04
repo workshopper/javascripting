@@ -37,7 +37,7 @@ jobs:
           HOME="$prefix" LANG=en ./bin/javascripting --help
           HOME="$prefix" LANG=en ./bin/javascripting select 0
           HOME="$prefix" LANG=en ./bin/javascripting current | grep -F INTRODUCTION
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: npm-package
           path: javascripting-*.tgz
@@ -52,7 +52,7 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version: 22.x
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
         with:
           name: npm-package
       - name: Publish and verify the release
